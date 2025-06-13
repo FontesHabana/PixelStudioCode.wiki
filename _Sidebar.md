@@ -1,5 +1,10 @@
 # 📚 PixelStudioCode Wiki
 
+## 🌐 Language / Idioma
+- 🇬🇧 [English Home](English-Home)
+- 🇪🇸 [Inicio en Español](Español-Home)
+
+---
 ## 🚀 Getting Started
 - [Home](English-Home)
 - [Installation](English-Installation)
