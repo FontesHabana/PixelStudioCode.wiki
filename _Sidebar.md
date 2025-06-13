@@ -1,8 +1,8 @@
 # 📚 PixelStudioCode Wiki
 
 ## 🌐 Language / Idioma
-- 🇬🇧 [English Home](English-Home)
-- 🇪🇸 [Inicio en Español](Español-Home)
+- EN [English Home](English-Home)
+- ES [Inicio en Español](Español-Home)
 
 ---
 ## 🚀 Getting Started
