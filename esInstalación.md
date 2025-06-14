@@ -7,7 +7,7 @@
 
 ## 1. Descargar el Release (Recomendado para usuarios que solo quieren usar la aplicación)
 
-- Ve a la [página de Releases](https://github.com/TU_USUARIO/PixelStudioCode/releases)  
+- Ve a la [página de Releases](https://github.com/FontesHabana/PixelStudioCode/releases)  
 - Descarga la última versión estable para tu sistema operativo (Windows, macOS, Linux)  
 - Extrae los archivos si es necesario y ejecuta el programa  
 - ¡No necesitas instalar ni compilar nada!  
@@ -25,3 +25,15 @@ git clone https://github.com/TU_USUARIO/PixelStudioCode.git
 
 🌐 Do you want the English version?  
 👉 [Usage installation in English](enInstallation)
+
+
+---
+
+<div align="center">
+
+🔗 [Repositorio](https://github.com/FontesHabana/PixelStudioCode) • [Releases](https://github.com/FontesHabana/PixelStudioCode/releases) • [Reportar un issue](https://github.com/FontesHabana/PixelStudioCode/issues)  
+
+📄 Licencia: [MIT](../blob/main/LICENSE)  
+💡 Desarrollado con ❤️ por **FontesHabana**
+
+</div>

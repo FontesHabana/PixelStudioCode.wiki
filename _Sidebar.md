@@ -1,26 +1,25 @@
 # 📚 PixelStudioCode Wiki
 
 ## 🌐 Language / Idioma
-- EN [English Home](English-Home)
-- ES [Inicio en Español](Español-Home)
+- EN [English Home](Home)
+- ES [Inicio en Español](esHome)
 
 ---
 ## 🚀 Getting Started
-- [Home](English-Home)
-- [Installation](English-Installation)
-- [Usage](English-Usage)
+- [Home](Home)
+- [Installation](enInstallation)
+- [Usage](enUsage)
 
 ## 🛠 Features
-- [Architecture](English-Architecture)
-- [Customization](English-Customization)
-- [Pixel Matrix Engine](English-Pixel-Matrix-Engine)
+- [Architecture](enArchitecture)
+- [Pixel Matrix Engine](enMatrixEngine)
 
 ## 📝 Contributing
-- [How to Contribute](English-Contributing)
+- [How to Contribute](enContributing)
 
 ## ❓ Help
-- [FAQ](English-FAQ)
-- [Report an Issue](https://github.com/TU_USUARIO/PixelStudioCode/issues)
+- [FAQ](enFAQ)
+- [Report an Issue](https://github.com/FontesHabana/PixelStudioCode/issues)
 
 ---
 

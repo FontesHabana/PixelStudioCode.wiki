@@ -53,3 +53,14 @@ Abre un nuevo issue si quieres proponer algo o necesitas asistencia.
 🌐 Do you want the English version? 
 <br>
 👉 [Contributing guide](enContributing)
+
+---
+
+<div align="center">
+
+🔗 [Repositorio](https://github.com/FontesHabana/PixelStudioCode) • [Releases](https://github.com/FontesHabana/PixelStudioCode/releases) • [Reportar un issue](https://github.com/FontesHabana/PixelStudioCode/issues)  
+
+📄 Licencia: [MIT](../blob/main/LICENSE)  
+💡 Desarrollado con ❤️ por **FontesHabana**
+
+</div>

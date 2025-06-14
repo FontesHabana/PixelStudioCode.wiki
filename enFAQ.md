@@ -8,7 +8,7 @@ PixelStudioCode is a visual development environment that helps users learn and e
 
 ### 2. How can I download and install the application?
 
-You can download the latest release from the [Releases page](https://github.com/TU_USUARIO/PixelStudioCode/releases) or clone the repository and build it yourself.
+You can download the latest release from the [Releases page](https://github.com/FontesHabana/PixelStudioCode/releases) or clone the repository and build it yourself.
 
 ---
 
@@ -26,7 +26,7 @@ Yes! PixelStudioCode supports an extended color palette with RGB values in both 
 
 ### 5. How do I contribute to the project?
 
-Check the [Contributing](English-Contributing) page for guidelines on how to contribute your code, report issues, or suggest features.
+Check the [Contributing](enContributing) page for guidelines on how to contribute your code, report issues, or suggest features.
 
 ---
 
@@ -38,7 +38,7 @@ Currently, the interface is in English, with plans to add more languages in the 
 
 ### 7. Where can I report bugs or request features?
 
-Please open an issue on the [GitHub Issues page](https://github.com/TU_USUARIO/PixelStudioCode/issues).
+Please open an issue on the [GitHub Issues page](https://github.com/FontesHabana/PixelStudioCode/issues).
 
 ---
 
@@ -50,3 +50,14 @@ Yes, once downloaded and installed, PixelStudioCode can be used offline without 
 
 🌐 ¿Quieres la versión en español?  
 👉 [Preguntas Frecuentes (Español)](esFAQ)
+
+---
+
+<div align="center">
+
+🔗 [Repository](https://github.com/FontesHabana/PixelStudioCode) • [Releases](https://github.com/FontesHabana/PixelStudioCode/releases) • [Report an Issue](https://github.com/FontesHabana/PixelStudioCode/issues)  
+
+📄 License: [MIT](../blob/main/LICENSE)  
+💡 Developed by **FontesHabana**
+
+</div>

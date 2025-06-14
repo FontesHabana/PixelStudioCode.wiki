@@ -52,3 +52,14 @@ Submit your PR to the main repository. Describe your changes clearly.
 
 🌐 ¿Quieres la versión en español?  
 👉 [Guía de contribución en español](esContribuir)
+
+---
+
+<div align="center">
+
+🔗 [Repository](https://github.com/FontesHabana/PixelStudioCode) • [Releases](https://github.com/FontesHabana/PixelStudioCode/releases) • [Report an Issue](https://github.com/FontesHabana/PixelStudioCode/issues)  
+
+📄 License: [MIT](../blob/main/LICENSE)  
+💡 Developed by **FontesHabana**
+
+</div>

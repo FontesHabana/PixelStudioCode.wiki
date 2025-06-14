@@ -50,9 +50,21 @@ La arquitectura permite añadir nuevas características como:
 
 ---
 
-¿Quieres más detalles técnicos o contribuir? Consulta [Cómo contribuir](esContribuir) o abre un [Issue](https://github.com/TU_USUARIO/PixelStudioCode/issues).
+¿Quieres más detalles técnicos o contribuir? Consulta [Cómo contribuir](esContribuir) o abre un [Issue](https://github.com/FontesHabana/PixelStudioCode/issues).
 
 ---
 
 🌐 Do you want the English version?  
 👉 [Architecture (English)](enArchitecture)
+
+
+---
+
+<div align="center">
+
+🔗 [Repositorio](https://github.com/FontesHabana/PixelStudioCode) • [Releases](https://github.com/FontesHabana/PixelStudioCode/releases) • [Reportar un issue](https://github.com/FontesHabana/PixelStudioCode/issues)  
+
+📄 Licencia: [MIT](../blob/main/LICENSE)  
+💡 Desarrollado con ❤️ por **FontesHabana**
+
+</div>

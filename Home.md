@@ -12,6 +12,7 @@ It provides a step-by-step interpreter, a pixel canvas, and tools to create and 
 - [Pixel Matrix Engine](enMatrixEngine)
 - [How to Contribute](enContributing)
 - [FAQ](enFAQ)
+- [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/FontesHabana/PixelStudioCode)
 
 ---
 
@@ -29,7 +30,7 @@ It provides a step-by-step interpreter, a pixel canvas, and tools to create and 
 
 <div align="center">
 
-🔗 [Repository](https://github.com/TU_USUARIO/PixelStudioCode) • [Releases](https://github.com/TU_USUARIO/PixelStudioCode/releases) • [Report an Issue](https://github.com/TU_USUARIO/PixelStudioCode/issues)  
+🔗 [Repository](https://github.com/FontesHabana/PixelStudioCode) • [Releases](https://github.com/FontesHabana/PixelStudioCode/releases) • [Report an Issue](https://github.com/FontesHabana/PixelStudioCode/issues)  
 
 📄 License: [MIT](../blob/main/LICENSE)  
 💡 Developed by **FontesHabana**

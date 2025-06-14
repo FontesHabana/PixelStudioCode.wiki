@@ -48,9 +48,20 @@ The architecture supports adding new features like:
 - Additional color formats  
 ---
 
-Need more technical details or want to contribute? Check [Contributing](enContributing) or open an [Issue](https://github.com/TU_USUARIO/PixelStudioCode/issues).
+Need more technical details or want to contribute? Check [Contributing](enContributing) or open an [Issue](https://github.com/FontesHabana/PixelStudioCode/issues).
 
 ---
 
 🌐 ¿Quieres la versión en español?  
 👉 [Arquitectura (Español)](esArquitectura)
+
+---
+
+<div align="center">
+
+🔗 [Repository](https://github.com/FontesHabana/PixelStudioCode) • [Releases](https://github.com/FontesHabana/PixelStudioCode/releases) • [Report an Issue](https://github.com/FontesHabana/PixelStudioCode/issues)  
+
+📄 License: [MIT](../blob/main/LICENSE)  
+💡 Developed by **FontesHabana**
+
+</div>

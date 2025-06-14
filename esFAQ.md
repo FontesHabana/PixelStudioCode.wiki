@@ -8,7 +8,7 @@ PixelStudioCode es un entorno de desarrollo visual que ayuda a los usuarios a ap
 
 ### 2. ¿Cómo puedo descargar e instalar la aplicación?
 
-Puedes descargar la última versión desde la [página de Releases](https://github.com/TU_USUARIO/PixelStudioCode/releases) o clonar el repositorio y compilarlo tú mismo.
+Puedes descargar la última versión desde la [página de Releases](https://github.com/FontesHabana/PixelStudioCode/releases) o clonar el repositorio y compilarlo tú mismo.
 
 ---
 
@@ -26,7 +26,7 @@ No, PixelStudioCode está diseñado para ser fácil de usar para principiantes y
 
 ### 5. ¿Cómo puedo contribuir al proyecto?
 
-Consulta la página de [Cómo Contribuir](Español-Contribuir) para conocer las pautas para aportar código, reportar problemas o sugerir funciones.
+Consulta la página de [Cómo Contribuir](esContribuir) para conocer las pautas para aportar código, reportar problemas o sugerir funciones.
 
 ---
 
@@ -38,7 +38,7 @@ Actualmente la interfaz está en inglés, con planes de añadir más idiomas en 
 
 ### 7. ¿Dónde puedo reportar errores o solicitar funciones?
 
-Por favor, abre un issue en la [página de Issues de GitHub](https://github.com/TU_USUARIO/PixelStudioCode/issues).
+Por favor, abre un issue en la [página de Issues de GitHub](https://github.com/FontesHabana/PixelStudioCode/issues).
 
 ---
 
@@ -50,3 +50,15 @@ Sí, una vez descargado e instalado, PixelStudioCode se puede usar sin conexión
 
 🌐 Do you want the English version?  
 👉 [FAQ (English)](enFAQ)
+
+
+---
+
+<div align="center">
+
+🔗 [Repositorio](https://github.com/FontesHabana/PixelStudioCode) • [Releases](https://github.com/FontesHabana/PixelStudioCode/releases) • [Reportar un issue](https://github.com/FontesHabana/PixelStudioCode/issues)  
+
+📄 Licencia: [MIT](../blob/main/LICENSE)  
+💡 Desarrollado con ❤️ por **FontesHabana**
+
+</div>

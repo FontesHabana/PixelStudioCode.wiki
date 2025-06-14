@@ -38,9 +38,21 @@ El **Motor de Matriz de Píxeles** es el componente central de **PixelStudioCode
 
 ---
 
-¿Necesitas más detalles? Consulta las [Preguntas frecuentes](esFAQ) o abre un [Issue](https://github.com/TU_USUARIO/PixelStudioCode/issues)
+¿Necesitas más detalles? Consulta las [Preguntas frecuentes](esFAQ) o abre un [Issue](https://github.com/FontesHabana/PixelStudioCode/issues)
 
 ---
 
 🌐 Do you want the English version?  
 👉 [Pixel Matrix Engine (English)](enPixelMatrixEngine)
+
+
+---
+
+<div align="center">
+
+🔗 [Repositorio](https://github.com/FontesHabana/PixelStudioCode) • [Releases](https://github.com/FontesHabana/PixelStudioCode/releases) • [Reportar un issue](https://github.com/FontesHabana/PixelStudioCode/issues)  
+
+📄 Licencia: [MIT](../blob/main/LICENSE)  
+💡 Desarrollado con ❤️ por **FontesHabana**
+
+</div>

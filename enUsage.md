@@ -36,9 +36,20 @@ Once you have installed or downloaded **PixelStudioCode**, follow these steps to
 
 ## Need more help?
 - Check the [FAQ](enFAQ)  
-- Report issues on the [GitHub Issues page](https://github.com/TU_USUARIO/PixelStudioCode/issues)
+- Report issues on the [GitHub Issues page](https://github.com/FontesHabana/PixelStudioCode/issues)
 
 ---
 
 🌐 ¿Quieres la versión en español?  
 👉 [Guía de uso en español](esUso)
+
+---
+
+<div align="center">
+
+🔗 [Repository](https://github.com/FontesHabana/PixelStudioCode) • [Releases](https://github.com/FontesHabana/PixelStudioCode/releases) • [Report an Issue](https://github.com/FontesHabana/PixelStudioCode/issues)  
+
+📄 License: [MIT](../blob/main/LICENSE)  
+💡 Developed by **FontesHabana**
+
+</div>

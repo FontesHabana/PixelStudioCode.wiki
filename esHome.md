@@ -12,6 +12,7 @@ Proporciona un intérprete paso a paso, un lienzo de píxeles y herramientas par
 - [Motor de Matriz de Píxeles](esMatrizPixeles)
 - [Cómo contribuir](esContribuir)
 - [Preguntas frecuentes](esFAQ)
+- [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/FontesHabana/PixelStudioCode)
 
 ---
 
@@ -29,7 +30,19 @@ Proporciona un intérprete paso a paso, un lienzo de píxeles y herramientas par
 
 <div align="center">
 
-🔗 [Repositorio](https://github.com/TU_USUARIO/PixelStudioCode) • [Releases](https://github.com/TU_USUARIO/PixelStudioCode/releases) • [Reportar un issue](https://github.com/TU_USUARIO/PixelStudioCode/issues)  
+🔗 [Repositorio](https://github.com/FontesHabana/PixelStudioCode) • [Releases](https://github.com/FontesHabana/PixelStudioCode/releases) • [Reportar un issue](https://github.com/FontesHabana/PixelStudioCode/issues)  
+
+📄 Licencia: [MIT](../blob/main/LICENSE)  
+💡 Desarrollado con ❤️ por **FontesHabana**
+
+</div>
+
+
+---
+
+<div align="center">
+
+🔗 [Repositorio](https://github.com/FontesHabana/PixelStudioCode) • [Releases](https://github.com/FontesHabana/PixelStudioCode/releases) • [Reportar un issue](https://github.com/FontesHabana/PixelStudioCode/issues)  
 
 📄 Licencia: [MIT](../blob/main/LICENSE)  
 💡 Desarrollado con ❤️ por **FontesHabana**
